@@ -1,0 +1,24 @@
+# Day 2: Advanced Variables, Types, and Population Analysis
+
+### 🐍 Python Programming (W3Schools)
+* **Indentation:** Python uses spaces to define blocks of code instead of curly braces `{}`.
+* **Built-In Functions:** Standard functions like `print()`, `input()`, and `type()` that are ready to use.
+* **Data Types & Numbers:** Categorizing data (Strings, Integers, Floats) and working with numerical data.
+* **Type Casting:** Converting one data type to another (e.g., converting a number to a string using `str()`).
+* **The One-Line Concept:** *"Python uses clean indentation to group code, and casting allows different data types to interact seamlessly."*
+
+### 🧮 Statistics (Jupyter Notebook Analysis)
+* **Outliers:** Extreme values in a dataset (like the massive populations of China and India) that pull the average (Mean) away from the true middle.
+* **The One-Line Concept:** *"Outliers heavily distort the Mean, making the Median a much safer metric to find the true center of our data."*
+
+#### 💻 Python Code Implemented Today:
+```python
+# Working with variables, built-in functions, and type casting
+my_name = "Sangavi"
+current_year = 2026
+graduation_year = 2028
+years_left = graduation_year - current_year
+
+# Casting the integer 'years_left' into a string to join with text!
+print("Student: " + my_name)
+print("Years left for graduation: " + str(years_left))
