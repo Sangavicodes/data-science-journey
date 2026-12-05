@@ -1,0 +1,20 @@
+# Day 3: Statistical Dispersion, Spread & Correlation
+
+### 🧮 Statistical Concepts & Intuition (One-Line Rule)
+* **Range:** The simplest measure of spread, defined as $\text{Max} - \text{Min}$.
+* **Variance ($\sigma^2$):** The average squared distance of each data point from the mean.
+* **Standard Deviation ($\sigma$ / SD):** The square root of variance ($SD = \sqrt{\text{Variance}}$); measures the typical distance points lie from the mean in original data units.
+* **Percentiles & Quartiles:** Cutoffs dividing sorted data into equal slices:
+  * $Q_1$ (25th percentile)
+  * $Q_2$ (50th percentile / Median)
+  * $Q_3$ (75th percentile)
+* **Interquartile Range (IQR):** The middle 50% spread ($IQR = Q_3 - Q_1$). Used with Tukey's fences to isolate outliers:
+  $$\text{Lower Fence} = Q_1 - 1.5 \times IQR$$
+  $$\text{Upper Fence} = Q_3 + 1.5 \times IQR$$
+* **Correlation ($r$):** Evaluates linear direction and strength between two features (scaled from $-1$ to $+1$).
+
+### 🐍 Python Implementation Summary
+* Computed range, variance, and standard deviation using pure Python and NumPy.
+* Applied 1.5x IQR boundary detection to extract statistical outliers automatically.
+* Verified linear feature correlation using `.corr()`.
+* Generated distribution histograms and boxplots in `notebook.py`.
